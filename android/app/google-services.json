@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1017897044649",
+    "firebase_url": "https://bansos-app-a91b8-default-rtdb.firebaseio.com",
+    "project_id": "bansos-app-a91b8",
+    "storage_bucket": "bansos-app-a91b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1017897044649:android:237996e9b0b55ea8a777b8",
+        "android_client_info": {
+          "package_name": "com.example.cek_bansos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxknLBlWXIjeuMWaKnqZKOsK7972q9DDg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
